@@ -1,6 +1,6 @@
 images:
 - name: ollama/ollama 
-  newTag: 0.40.22 
+  newTag: 0.40.23 
 
 namespace: ollama 
 
